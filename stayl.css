@@ -1,0 +1,29 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+table, th, td{
+ border:  2px solid blue  ;
+ border-collapse: collapse;
+ text-align: center;
+ font-size: 20px;
+}
+th, td{
+color: aliceblue;
+padding: 20px;
+}
+.green{
+    background-color: darkgreen;
+}
+.red{
+    background-color: red;
+}
+.black{
+    background-color: black;
+    
+}
+.yellow{
+    background-color: yellow;
+    color: black;
+}
